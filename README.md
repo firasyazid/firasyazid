@@ -1,6 +1,6 @@
 # Hello, I'm Firas 👋
 
-### Software Engineer | Web & Mobile Developer | AI Solutions @ Noble Mind  
+### AI Software Engineer | Web & Mobile Developer | AI Solutions @ Noble Mind  
 I'm a **technology enthusiast** since childhood
 Also diving into **AI projects**, and I enjoy solving real-world problems through code. 🚀
 
